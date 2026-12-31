@@ -177,10 +177,10 @@ const devang = {
       <h3 align="center"><a href="https://github.com/BravesDevs/Agentable.io">Agentable.io</a></h3>
       <p align="center"><em>Visual AI agent builder</em></p>
       <ul>
-        <li>Drag-and-drop canvas. Every flow ships as a <strong>live REST endpoint</strong></li>
-        <li>Claude and GPT-4o stream token-by-token over SSE</li>
+        <li>Drag-and-drop canvas for input, prompt, LLM, tool, database, embedding, and vector nodes</li>
+        <li>A run starts with <code>POST /api/v1/flows/:id/run</code>, then streams tokens over SSE</li>
         <li>Text, files, images, JSON, and URL inputs, plus HTTP tool nodes</li>
-        <li><strong>Stack:</strong> Next.js · React Flow · Vercel AI SDK · Mastra · Neon Postgres · Drizzle · MCP · Langfuse</li>
+        <li><strong>Stack:</strong> Next.js · React Flow · Vercel AI SDK · Neon Postgres · Drizzle · Langfuse</li>
       </ul>
     </td>
   </tr>
@@ -190,9 +190,9 @@ const devang = {
       <p align="center"><em>Terraform right-sizing</em></p>
       <ul>
         <li>Built at <strong>ConHacks 2026</strong></li>
-        <li>Reads Terraform changes and live usage metrics</li>
-        <li>Opens the suggested config as a pull request</li>
-        <li><strong>Stack:</strong> FastAPI · React · Postgres · Terraform</li>
+        <li>Loads DigitalOcean droplet recommendations from Snowflake</li>
+        <li>Shows Terraform diffs and opens a GitHub pull request</li>
+        <li><strong>Stack:</strong> FastAPI · React · Snowflake · Postgres · Terraform</li>
       </ul>
     </td>
     <td width="50%" valign="top">
