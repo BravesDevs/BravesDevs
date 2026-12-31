@@ -125,19 +125,6 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
       <sub>FastAPI · React · Snowflake · Terraform</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/BravesDevs/lc-solves">
-        <img src="./profile/projects/lc-solves.jpg" alt="lc-solves LeetCode and DSA practice" width="100%"/>
-      </a>
-      <br/>
-      <strong><a href="https://github.com/BravesDevs/lc-solves">lc-solves</a></strong>
-      <br/>
-      LeetCode and DSA practice archive
-      <br/>
-      <sub>Python · TypeScript · Rust</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
       <a href="https://github.com/BravesDevs/AllmapsFE">
         <img src="./profile/projects/allmaps-fe.jpg" alt="Allmaps learning roadmaps" width="100%"/>
       </a>
