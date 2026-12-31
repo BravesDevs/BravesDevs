@@ -220,8 +220,8 @@ const devang = {
       <p align="center"><em>LeetCode and DSA practice</em></p>
       <ul>
         <li>Blind 75, daily problems, and interview practice</li>
-        <li>Data structures and algorithms in Python</li>
-        <li><strong>Stack:</strong> Python</li>
+        <li>Data structures and algorithms, plus TypeScript and Rust drills</li>
+        <li><strong>Stack:</strong> Python · TypeScript · Rust</li>
       </ul>
     </td>
   </tr>
