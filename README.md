@@ -40,12 +40,8 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
 
 <table width="100%" cellpadding="12" cellspacing="10">
   <tr>
-    <td colspan="2">
-      <img src="./profile/spacer.png" width="100%" height="1" alt=""/>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
+      <img src="./profile/table-width.png" width="100%" height="1" alt=""/><br/>
       <strong>Reklaim Inc.</strong><br/>
       AI Automation Engineer<br/>
       <sub>Toronto · Jun 2026 – Nov 2026</sub>
@@ -55,6 +51,7 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
       Semantic UI package, <strong>62</strong> components
     </td>
     <td width="50%" valign="top">
+      <img src="./profile/table-width.png" width="100%" height="1" alt=""/><br/>
       <strong>Playgrnd</strong><br/>
       Full Stack AI Engineer<br/>
       <sub>Toronto · Nov 2025 – May 2026</sub>
