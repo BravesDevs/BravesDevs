@@ -48,8 +48,8 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
       <sub>Toronto · Jun 2026 – Nov 2026</sub>
       <br/><br/>
       Slack MCP and custom skills<br/>
-      Monthly user cost <strong>−35%</strong>, CA$4,800 → CA$3,100<br/>
-      Semantic UI package, <strong>62</strong> components
+      User cost <strong>−35%</strong><br/>
+      <strong>62</strong> shared UI components
     </td>
     <td width="50%" valign="top">
       <strong>Playgrnd</strong><br/>
@@ -67,9 +67,9 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
       Software Engineer<br/>
       <sub>Toronto · Dec 2024 – Oct 2025</sub>
       <br/><br/>
-      QueryGen vectorized <strong>500+</strong> tables, accuracy <strong>+60%</strong><br/>
-      Chrome extension V2 mapped <strong>300+</strong> APIs<br/>
-      Latency <strong>78s → 22s</strong>, database load <strong>−30%</strong>
+      QueryGen, <strong>500+</strong> tables, <strong>+60%</strong><br/>
+      Chrome extension mapped <strong>300+</strong> APIs<br/>
+      Latency <strong>78s → 22s</strong>
     </td>
     <td width="50%" valign="top">
       <strong>Maruti Techlabs</strong><br/>
