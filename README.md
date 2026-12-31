@@ -125,21 +125,13 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/BravesDevs/AllmapsBE">
-        <img src="./profile/projects/allmaps-be.jpg" alt="AllmapsBE AI roadmap API" width="100%"/>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/BravesDevs/AllmapsFE">
+        <img src="./profile/projects/allmaps-fe.jpg" alt="Allmaps learning roadmaps" width="100%"/>
       </a>
-      <h3 align="center"><a href="https://github.com/BravesDevs/AllmapsBE">AllmapsBE</a></h3>
-      <p align="center">Gemini roadmap API. Generates a sequential plan for a goal or skill.</p>
-      <p align="center"><sub>TypeScript · Express · Gemini · Docker</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://bravesdevs.github.io/AllmapsFE/">
-        <img src="./profile/projects/allmaps-fe.jpg" alt="AllmapsFE roadmap UI" width="100%"/>
-      </a>
-      <h3 align="center"><a href="https://github.com/BravesDevs/AllmapsFE">AllmapsFE</a></h3>
-      <p align="center">Search a goal and render the generated roadmap. Live at <a href="https://bravesdevs.github.io/AllmapsFE/">GitHub Pages</a>.</p>
-      <p align="center"><sub>React · Vite · TypeScript · React Diagrams</sub></p>
+      <h3 align="center"><a href="https://github.com/BravesDevs/AllmapsBE">AllmapsBE</a> · <a href="https://github.com/BravesDevs/AllmapsFE">AllmapsFE</a></h3>
+      <p align="center">Gemini roadmap API plus a React diagram UI. Live at <a href="https://bravesdevs.github.io/AllmapsFE/">GitHub Pages</a>.</p>
+      <p align="center"><sub>TypeScript · Express · Gemini · React · Vite · React Diagrams</sub></p>
     </td>
   </tr>
 </table>
