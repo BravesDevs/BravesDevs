@@ -68,7 +68,7 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
       <sub>Toronto · Dec 2024 – Oct 2025</sub>
       <br/><br/>
       QueryGen, <strong>500+</strong> tables, <strong>+60%</strong><br/>
-      Chrome extension mapped <strong>300+</strong> APIs<br/>
+      Chrome extension, <strong>300+</strong> APIs<br/>
       Latency <strong>78s → 22s</strong>
     </td>
     <td width="50%" valign="top">
