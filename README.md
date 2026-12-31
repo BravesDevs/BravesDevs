@@ -47,18 +47,18 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
       AI Automation Engineer<br/>
       <sub>Toronto · Jun 2026 – Nov 2026</sub>
       <br/><br/>
-      Slack MCP and custom skills, removing robotic replies in that flow<br/>
-      Langfuse telemetry cut monthly user cost by <strong>35%</strong>, CA$4,800 → CA$3,100<br/>
-      Semantic UI package, <strong>62</strong> shared components
+      Slack MCP and custom skills<br/>
+      Monthly user cost <strong>−35%</strong>, CA$4,800 → CA$3,100<br/>
+      Semantic UI package, <strong>62</strong> components
     </td>
     <td width="50%" valign="top">
       <strong>Playgrnd</strong><br/>
       Full Stack AI Engineer<br/>
       <sub>Toronto · Nov 2025 – May 2026</sub>
       <br/><br/>
-      <strong>2</strong> agents automated <strong>98%</strong> of the manual workflow<br/>
+      <strong>2</strong> agents automated <strong>98%</strong> of the workflow<br/>
       Counterparty profit <strong>+35%</strong><br/>
-      Prisma and PostgreSQL schema across <strong>6</strong> services
+      Prisma and PostgreSQL across <strong>6</strong> services
     </td>
   </tr>
   <tr>
@@ -67,8 +67,8 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
       Software Engineer<br/>
       <sub>Toronto · Dec 2024 – Oct 2025</sub>
       <br/><br/>
-      QueryGen vectorized <strong>500+</strong> tables, retrieval accuracy <strong>+60%</strong><br/>
-      Chrome extension V2 mapped <strong>300+</strong> APIs, form time <strong>−70%</strong><br/>
+      QueryGen vectorized <strong>500+</strong> tables, accuracy <strong>+60%</strong><br/>
+      Chrome extension V2 mapped <strong>300+</strong> APIs<br/>
       Latency <strong>78s → 22s</strong>, database load <strong>−30%</strong>
     </td>
     <td width="50%" valign="top">
@@ -76,9 +76,9 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
       Software Engineer L2<br/>
       <sub>Bengaluru · Aug 2021 – Apr 2023</sub>
       <br/><br/>
-      <strong>3</strong> products across chatbots, B2B, and healthcare, <strong>US$800k+</strong> combined<br/>
+      <strong>3</strong> products, <strong>US$800k+</strong> combined<br/>
       Serverless ingest, downtime <strong>−28%</strong><br/>
-      Mailbox service with <strong>25+</strong> email capabilities
+      Mailbox service with <strong>25+</strong> capabilities
     </td>
   </tr>
 </table>
