@@ -1,7 +1,5 @@
 <!--
   Profile README for https://github.com/BravesDevs
-  Stat cards and the contribution snake in ./profile refresh from
-  .github/workflows/profile-cards.yml.
 -->
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f2937&height=168&section=header&text=Devang%20Parekh&fontSize=46&fontColor=ffffff&fontAlignY=42&desc=AI%20Automation%20Engineer%20%C2%B7%20Toronto&descAlignY=68&descSize=18"/>
@@ -188,37 +186,6 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
   <img src="https://img.shields.io/badge/Langfuse-111111?style=flat-square" alt="Langfuse"/>
   <img src="https://img.shields.io/badge/Pinecone-121212?style=flat-square&logo=pinecone&logoColor=white" alt="Pinecone"/>
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-</p>
-
----
-
-## Activity
-
-<p align="center">
-  <img height="180" src="./profile/stats.svg" alt="GitHub stats"/>
-  <img height="180" src="./profile/top-langs.svg" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=BravesDevs&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=BravesDevs&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="./profile/github-contribution-grid-snake.svg"/>
-    <img alt="GitHub contribution grid snake animation" src="./profile/github-contribution-grid-snake.svg"/>
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/devangmp">
-    <img src="https://leetcard.jacoblin.cool/devangmp?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats"/>
-  </a>
 </p>
 
 ---
