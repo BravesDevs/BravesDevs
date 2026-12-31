@@ -165,7 +165,7 @@ const devang = {
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/BravesDevs/Gujarati-Accent-Detection">Gujarati-Accent-Detection</a></h3>
+      <h3 align="center"><a href="https://github.com/BravesDevs/DialectDetect">DialectDetect</a></h3>
       <p align="center"><em>Five-way dialect classifier</em></p>
       <ul>
         <li>Ahmedabadi, Charotari, Surati, Mahesani, Kathiyavadi</li>
