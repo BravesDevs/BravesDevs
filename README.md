@@ -136,27 +136,17 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/BravesDevs/AllmapsBE">
-        <img src="./profile/projects/allmaps-be.jpg" alt="AllmapsBE AI roadmap API" width="100%"/>
-      </a>
-      <br/>
-      <strong><a href="https://github.com/BravesDevs/AllmapsBE">AllmapsBE</a></strong>
-      <br/>
-      Gemini API for learning roadmaps
-      <br/>
-      <sub>TypeScript · Express · Gemini</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
       <a href="https://github.com/BravesDevs/AllmapsFE">
-        <img src="./profile/projects/allmaps-fe.jpg" alt="AllmapsFE roadmap UI" width="100%"/>
+        <img src="./profile/projects/allmaps-fe.jpg" alt="Allmaps learning roadmaps" width="100%"/>
       </a>
       <br/>
-      <strong><a href="https://github.com/BravesDevs/AllmapsFE">AllmapsFE</a></strong>
+      <strong><a href="https://github.com/BravesDevs/AllmapsBE">AllmapsBE</a> | <a href="https://github.com/BravesDevs/AllmapsFE">AllmapsFE</a></strong>
       <br/>
-      React UI for generated roadmaps
+      Fine Tuned Gemini API and UI for roadmaps
       <br/>
-      <sub>React · Vite · TypeScript</sub>
+      <sub>TypeScript · Express · Gemini · React · Vite</sub>
     </td>
+    <td width="50%" align="center" valign="top"></td>
   </tr>
 </table>
 
