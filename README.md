@@ -165,6 +165,15 @@ const devang = {
 <table align="center">
   <tr>
     <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/BravesDevs/Gujarati-Accent-Detection">Gujarati-Accent-Detection</a></h3>
+      <p align="center"><em>Five-way dialect classifier</em></p>
+      <ul>
+        <li>Ahmedabadi, Charotari, Surati, Mahesani, Kathiyavadi</li>
+        <li>Audio is transcribed first. The model classifies the transcript</li>
+        <li><strong>Stack:</strong> Python · Django 5 · Keras · SpeechRecognition</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/BravesDevs/Agentable.io">Agentable.io</a></h3>
       <p align="center"><em>Visual AI agent builder</em></p>
       <ul>
@@ -174,20 +183,10 @@ const devang = {
         <li><strong>Stack:</strong> Next.js · React Flow · Vercel AI SDK · Mastra · Neon Postgres · Drizzle · MCP · Langfuse</li>
       </ul>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/BravesDevs/Finlysis">Finlysis</a></h3>
-      <p align="center"><em>Personal finance API</em></p>
-      <ul>
-        <li>Plaid Link for bank connections</li>
-        <li>CSV import with batch tracking</li>
-        <li>Cash flow, burn rate, and merchant analytics</li>
-        <li><strong>Stack:</strong> NestJS · Prisma · MySQL · JWT</li>
-      </ul>
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/BravesDevs/ConHacks2026">Infralens</a></h3>
+      <h3 align="center"><a href="https://github.com/BravesDevs/Infralens">Infralens</a></h3>
       <p align="center"><em>Terraform right-sizing</em></p>
       <ul>
         <li>Built at <strong>ConHacks 2026</strong></li>
@@ -197,12 +196,32 @@ const devang = {
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/BravesDevs/Gujarati-Accent-Detection">Gujarati dialects</a></h3>
-      <p align="center"><em>Five-way dialect classifier</em></p>
+      <h3 align="center"><a href="https://github.com/BravesDevs/AllmapsBE">AllmapsBE</a></h3>
+      <p align="center"><em>AI roadmap API</em></p>
       <ul>
-        <li>Ahmedabadi, Charotari, Surati, Mahesani, Kathiyavadi</li>
-        <li>Audio is transcribed first. The model classifies the transcript</li>
-        <li><strong>Stack:</strong> Python · Django 5 · Keras · SpeechRecognition</li>
+        <li>Generates sequential roadmaps for a goal or skill</li>
+        <li>Gemini produces the step-by-step plan</li>
+        <li><strong>Stack:</strong> TypeScript · Express · Gemini · Docker</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/BravesDevs/AllmapsFE">AllmapsFE</a></h3>
+      <p align="center"><em>Allmaps roadmap UI</em></p>
+      <ul>
+        <li>Search a goal and render the generated roadmap</li>
+        <li>Live at <a href="https://bravesdevs.github.io/AllmapsFE/">GitHub Pages</a></li>
+        <li><strong>Stack:</strong> React · Vite · TypeScript · React Diagrams</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/BravesDevs/lc-solves">lc-solves</a></h3>
+      <p align="center"><em>LeetCode and DSA practice</em></p>
+      <ul>
+        <li>Blind 75, daily problems, and interview practice</li>
+        <li>Data structures and algorithms in Python</li>
+        <li><strong>Stack:</strong> Python</li>
       </ul>
     </td>
   </tr>
