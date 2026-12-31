@@ -38,7 +38,12 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
 
 ## Experience
 
-<table width="100%" cellpadding="14" cellspacing="10">
+<table width="100%" cellpadding="12" cellspacing="10">
+  <tr>
+    <td colspan="2">
+      <img src="./profile/spacer.png" width="100%" height="1" alt=""/>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>Reklaim Inc.</strong><br/>
@@ -46,17 +51,17 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
       <sub>Toronto · Jun 2026 – Nov 2026</sub>
       <br/><br/>
       Slack MCP and custom skills<br/>
-      User cost <strong>−35%</strong><br/>
-      <strong>62</strong> shared UI components
+      User cost <strong>−35%</strong>, CA$4,800 → CA$3,100<br/>
+      Semantic UI package, <strong>62</strong> components
     </td>
     <td width="50%" valign="top">
       <strong>Playgrnd</strong><br/>
       Full Stack AI Engineer<br/>
       <sub>Toronto · Nov 2025 – May 2026</sub>
       <br/><br/>
-      <strong>2</strong> agents, <strong>98%</strong> automated<br/>
+      <strong>2</strong> agents automated <strong>98%</strong> of the workflow<br/>
       Counterparty profit <strong>+35%</strong><br/>
-      Prisma schema, <strong>6</strong> services
+      Prisma and PostgreSQL across <strong>6</strong> services
     </td>
   </tr>
   <tr>
@@ -65,18 +70,18 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
       Software Engineer<br/>
       <sub>Toronto · Dec 2024 – Oct 2025</sub>
       <br/><br/>
-      QueryGen, <strong>500+</strong> tables<br/>
-      Accuracy <strong>+60%</strong><br/>
-      Latency <strong>78s → 22s</strong>
+      QueryGen vectorized <strong>500+</strong> tables, accuracy <strong>+60%</strong><br/>
+      Chrome extension mapped <strong>300+</strong> APIs<br/>
+      Latency <strong>78s → 22s</strong>, database load <strong>−30%</strong>
     </td>
     <td width="50%" valign="top">
       <strong>Maruti Techlabs</strong><br/>
       Software Engineer L2<br/>
       <sub>Bengaluru · Aug 2021 – Apr 2023</sub>
       <br/><br/>
-      <strong>3</strong> products, <strong>US$800k+</strong><br/>
-      Ingest downtime <strong>−28%</strong><br/>
-      Mailbox, <strong>25+</strong> capabilities
+      <strong>3</strong> products, <strong>US$800k+</strong> combined<br/>
+      Serverless ingest, downtime <strong>−28%</strong><br/>
+      Mailbox service with <strong>25+</strong> capabilities
     </td>
   </tr>
 </table>
