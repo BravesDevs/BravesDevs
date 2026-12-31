@@ -56,9 +56,9 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
       Full Stack AI Engineer<br/>
       <sub>Toronto · Nov 2025 – May 2026</sub>
       <br/><br/>
-      <strong>2</strong> agents automated <strong>98%</strong> of the workflow<br/>
+      <strong>2</strong> agents, <strong>98%</strong> automated<br/>
       Counterparty profit <strong>+35%</strong><br/>
-      Prisma and PostgreSQL across <strong>6</strong> services
+      Prisma schema, <strong>6</strong> services
     </td>
   </tr>
   <tr>
@@ -76,9 +76,9 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
       Software Engineer L2<br/>
       <sub>Bengaluru · Aug 2021 – Apr 2023</sub>
       <br/><br/>
-      <strong>3</strong> products, <strong>US$800k+</strong> combined<br/>
-      Serverless ingest, downtime <strong>−28%</strong><br/>
-      Mailbox service with <strong>25+</strong> capabilities
+      <strong>3</strong> products, <strong>US$800k+</strong><br/>
+      Ingest downtime <strong>−28%</strong><br/>
+      Mailbox, <strong>25+</strong> capabilities
     </td>
   </tr>
 </table>
