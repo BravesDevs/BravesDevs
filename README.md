@@ -40,45 +40,45 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
 
 ## Experience
 
-<table>
+<table width="100%" cellpadding="14" cellspacing="10">
   <tr>
     <td width="50%" valign="top">
-      <h3>Reklaim Inc.</h3>
-      <p><strong>AI Automation Engineer</strong><br/>Toronto · Jun 2026 – Nov 2026</p>
-      <ul>
-        <li>Slack MCP and custom skills, removing robotic replies in that flow</li>
-        <li>Langfuse telemetry cut monthly user cost by <strong>35%</strong>, CA$4,800 → CA$3,100</li>
-        <li>Semantic UI package, <strong>62</strong> shared components</li>
-      </ul>
+      <strong>Reklaim Inc.</strong><br/>
+      AI Automation Engineer<br/>
+      <sub>Toronto · Jun 2026 – Nov 2026</sub>
+      <br/><br/>
+      Slack MCP and custom skills, removing robotic replies in that flow<br/>
+      Langfuse telemetry cut monthly user cost by <strong>35%</strong>, CA$4,800 → CA$3,100<br/>
+      Semantic UI package, <strong>62</strong> shared components
     </td>
     <td width="50%" valign="top">
-      <h3>Playgrnd</h3>
-      <p><strong>Full Stack AI Engineer</strong><br/>Toronto · Nov 2025 – May 2026</p>
-      <ul>
-        <li><strong>2</strong> agents automated <strong>98%</strong> of the manual workflow</li>
-        <li>Counterparty profit <strong>+35%</strong></li>
-        <li>Prisma and PostgreSQL schema across <strong>6</strong> services</li>
-      </ul>
+      <strong>Playgrnd</strong><br/>
+      Full Stack AI Engineer<br/>
+      <sub>Toronto · Nov 2025 – May 2026</sub>
+      <br/><br/>
+      <strong>2</strong> agents automated <strong>98%</strong> of the manual workflow<br/>
+      Counterparty profit <strong>+35%</strong><br/>
+      Prisma and PostgreSQL schema across <strong>6</strong> services
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>FIYGE Research Inc.</h3>
-      <p><strong>Software Engineer</strong><br/>Toronto · Dec 2024 – Oct 2025</p>
-      <ul>
-        <li>QueryGen vectorized <strong>500+</strong> tables, retrieval accuracy <strong>+60%</strong></li>
-        <li>Chrome extension V2 mapped <strong>300+</strong> APIs, form time <strong>−70%</strong></li>
-        <li>Latency <strong>78s → 22s</strong>, database load <strong>−30%</strong></li>
-      </ul>
+      <strong>FIYGE Research Inc.</strong><br/>
+      Software Engineer<br/>
+      <sub>Toronto · Dec 2024 – Oct 2025</sub>
+      <br/><br/>
+      QueryGen vectorized <strong>500+</strong> tables, retrieval accuracy <strong>+60%</strong><br/>
+      Chrome extension V2 mapped <strong>300+</strong> APIs, form time <strong>−70%</strong><br/>
+      Latency <strong>78s → 22s</strong>, database load <strong>−30%</strong>
     </td>
     <td width="50%" valign="top">
-      <h3>Maruti Techlabs</h3>
-      <p><strong>Software Engineer L2</strong><br/>Bengaluru · Aug 2021 – Apr 2023</p>
-      <ul>
-        <li><strong>3</strong> products across chatbots, B2B, and healthcare, <strong>US$800k+</strong> combined</li>
-        <li>Serverless ingest, downtime <strong>−28%</strong></li>
-        <li>Mailbox service with <strong>25+</strong> email capabilities</li>
-      </ul>
+      <strong>Maruti Techlabs</strong><br/>
+      Software Engineer L2<br/>
+      <sub>Bengaluru · Aug 2021 – Apr 2023</sub>
+      <br/><br/>
+      <strong>3</strong> products across chatbots, B2B, and healthcare, <strong>US$800k+</strong> combined<br/>
+      Serverless ingest, downtime <strong>−28%</strong><br/>
+      Mailbox service with <strong>25+</strong> email capabilities
     </td>
   </tr>
 </table>
@@ -87,51 +87,77 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
 
 ## Projects
 
-<table>
+<table width="100%" cellpadding="12" cellspacing="10">
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
       <a href="https://github.com/BravesDevs/Agentable.io">
         <img src="./profile/projects/agentable.jpg" alt="Agentable visual AI agent builder" width="100%"/>
       </a>
-      <h3 align="center"><a href="https://github.com/BravesDevs/Agentable.io">Agentable.io</a></h3>
-      <p align="center">Drag-and-drop canvas for LLM workflows. A run returns a <code>runId</code>, then streams tokens over SSE.</p>
-      <p align="center"><sub>Next.js · React Flow · Vercel AI SDK · Neon · Drizzle</sub></p>
+      <br/>
+      <strong><a href="https://github.com/BravesDevs/Agentable.io">Agentable.io</a></strong>
+      <br/>
+      Visual canvas for LLM workflows
+      <br/>
+      <sub>Next.js · React Flow · Neon · Drizzle</sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
       <a href="https://github.com/BravesDevs/DialectDetect">
         <img src="./profile/projects/dialectdetect.jpg" alt="DialectDetect Gujarati dialect classifier" width="100%"/>
       </a>
-      <h3 align="center"><a href="https://github.com/BravesDevs/DialectDetect">DialectDetect</a></h3>
-      <p align="center">Five-way Gujarati dialect classifier. Audio is transcribed first. The model classifies the transcript.</p>
-      <p align="center"><sub>Python · Django 5 · Keras · SpeechRecognition</sub></p>
+      <br/>
+      <strong><a href="https://github.com/BravesDevs/DialectDetect">DialectDetect</a></strong>
+      <br/>
+      Five-way Gujarati dialect classifier
+      <br/>
+      <sub>Python · Django 5 · Keras</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
       <a href="https://github.com/BravesDevs/Infralens">
         <img src="./profile/projects/infralens.jpg" alt="Infralens Terraform right-sizing" width="100%"/>
       </a>
-      <h3 align="center"><a href="https://github.com/BravesDevs/Infralens">Infralens</a></h3>
-      <p align="center">ConHacks 2026. Loads DigitalOcean droplet recommendations from Snowflake and opens a GitHub pull request.</p>
-      <p align="center"><sub>FastAPI · React · Snowflake · Postgres · Terraform</sub></p>
+      <br/>
+      <strong><a href="https://github.com/BravesDevs/Infralens">Infralens</a></strong>
+      <br/>
+      Terraform right-sizing from Snowflake
+      <br/>
+      <sub>FastAPI · React · Snowflake · Terraform</sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
       <a href="https://github.com/BravesDevs/lc-solves">
         <img src="./profile/projects/lc-solves.jpg" alt="lc-solves LeetCode and DSA practice" width="100%"/>
       </a>
-      <h3 align="center"><a href="https://github.com/BravesDevs/lc-solves">lc-solves</a></h3>
-      <p align="center">LeetCode solutions, Blind 75, interview drills, and data-structure implementations.</p>
-      <p align="center"><sub>Python · TypeScript · Rust</sub></p>
+      <br/>
+      <strong><a href="https://github.com/BravesDevs/lc-solves">lc-solves</a></strong>
+      <br/>
+      LeetCode and DSA practice archive
+      <br/>
+      <sub>Python · TypeScript · Rust</sub>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/BravesDevs/AllmapsFE">
-        <img src="./profile/projects/allmaps-fe.jpg" alt="Allmaps learning roadmaps" width="100%"/>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/BravesDevs/AllmapsBE">
+        <img src="./profile/projects/allmaps-be.jpg" alt="AllmapsBE AI roadmap API" width="100%"/>
       </a>
-      <h3 align="center"><a href="https://github.com/BravesDevs/AllmapsBE">AllmapsBE</a> · <a href="https://github.com/BravesDevs/AllmapsFE">AllmapsFE</a></h3>
-      <p align="center">Gemini roadmap API plus a React diagram UI. Live at <a href="https://bravesdevs.github.io/AllmapsFE/">GitHub Pages</a>.</p>
-      <p align="center"><sub>TypeScript · Express · Gemini · React · Vite · React Diagrams</sub></p>
+      <br/>
+      <strong><a href="https://github.com/BravesDevs/AllmapsBE">AllmapsBE</a></strong>
+      <br/>
+      Gemini API for learning roadmaps
+      <br/>
+      <sub>TypeScript · Express · Gemini</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/BravesDevs/AllmapsFE">
+        <img src="./profile/projects/allmaps-fe.jpg" alt="AllmapsFE roadmap UI" width="100%"/>
+      </a>
+      <br/>
+      <strong><a href="https://github.com/BravesDevs/AllmapsFE">AllmapsFE</a></strong>
+      <br/>
+      React UI for generated roadmaps
+      <br/>
+      <sub>React · Vite · TypeScript</sub>
     </td>
   </tr>
 </table>
@@ -148,13 +174,12 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,py,java,bash,react,nextjs,nodejs&perline=8" alt="Languages and frameworks"/>
-</p>
-<p align="center">
+  <br/>
   <img src="https://skillicons.dev/icons?i=nestjs,spring,fastapi,graphql,prisma,postgres,mysql,mongodb&perline=8" alt="Backend and data"/>
-</p>
-<p align="center">
+  <br/>
   <img src="https://skillicons.dev/icons?i=aws,docker,nginx,githubactions,linux,git,selenium,flask&perline=8" alt="DevOps and tooling"/>
 </p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/RAG-0FA47F?style=flat-square" alt="RAG"/>
   <img src="https://img.shields.io/badge/Mastra-6C47FF?style=flat-square" alt="Mastra"/>
