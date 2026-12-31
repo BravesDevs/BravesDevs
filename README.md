@@ -146,7 +146,6 @@ Before that I shipped production agents at **Playgrnd**, built **QueryGen** at F
       <br/>
       <sub>TypeScript · Express · Gemini · React · Vite</sub>
     </td>
-    <td width="50%" align="center" valign="top"></td>
   </tr>
 </table>
 
